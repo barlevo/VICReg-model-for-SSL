@@ -102,7 +102,11 @@ dmypy.json
 *.jpeg
 *.pdf
 !report.pdf
-!"Advanced Machine Learning Ex 3 Representation Learning 2025.pdf"
+!Advanced Machine Learning Ex 3 Representation Learning 2025.pdf
+*.docx
+*.zip
+README
+!README.md
 train_knn_indices.npy
 *.log
 
